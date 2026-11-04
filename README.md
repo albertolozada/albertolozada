@@ -12,7 +12,7 @@
 
 | Project | What it does | Status |
 |---|---|---|
-| [**carbon-geo-mcp**](https://github.com/albertolozada/carbon-geo-mcp) | MCP server with audit-oriented GIS tools for carbon projects: area by stratum, declared vs. calculated areas, overlaps, plot checks, forest loss and data completeness, always with an explicit CRS check | v0.1 available |
+| [**carbon-geo-mcp**](https://github.com/albertolozada/carbon-geo-mcp) | MCP server with audit-oriented GIS tools for carbon projects: a CRS plan before measuring, area by stratum, declared vs. calculated areas, overlaps, plot checks, forest loss, satellite imagery availability (STAC) and check maps | v0.2 available |
 | **redd-deforestation-chaco** | Spatial clustering (Moran's I, Getis-Ord Gi*) of deforestation in the Paraguayan Chaco with public data | In progress |
 | **ndvi-sentinel2-redd** | Sentinel-2 NDVI and land cover (ESA WorldCover) for a public REDD+ project | Planned |
 | **qgis-audit-atlas** | Automated QGIS atlas: one evidence map per stratum or plot | Planned |
