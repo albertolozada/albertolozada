@@ -13,7 +13,7 @@
 | Project | What it does | Status |
 |---|---|---|
 | [**carbon-geo-mcp**](https://github.com/albertolozada/carbon-geo-mcp) | MCP server with audit-oriented GIS tools for carbon projects: a CRS plan before measuring, area by stratum, declared vs. calculated areas, overlaps, plot checks, forest loss, satellite imagery availability (STAC) and check maps | v0.2 available |
-| **redd-deforestation-chaco** | Spatial clustering (Moran's I, Getis-Ord Gi*) of deforestation in the Paraguayan Chaco with public data | In progress |
+| [**deforestation-hotspots-colombia**](https://github.com/albertolozada/deforestation-hotspots-colombia) | Where deforestation clusters in the Colombian Amazon and Chocó (Moran's I, Getis-Ord Gi* via gis-mcp), and how past hot spots improve a VT0007-style (VM0048) risk map | Available |
 | **ndvi-sentinel2-redd** | Sentinel-2 NDVI and land cover (ESA WorldCover) for a public REDD+ project | Planned |
 | **qgis-audit-atlas** | Automated QGIS atlas: one evidence map per stratum or plot | Planned |
 
