@@ -14,7 +14,7 @@
 |---|---|---|
 | [**carbon-geo-mcp**](https://github.com/albertolozada/carbon-geo-mcp) | MCP server with audit-oriented GIS tools for carbon projects: a CRS plan before measuring, area by stratum, declared vs. calculated areas, overlaps, plot checks, forest loss, satellite imagery availability (STAC) and check maps | v0.2 available |
 | [**deforestation-hotspots-colombia**](https://github.com/albertolozada/deforestation-hotspots-colombia) | Where deforestation clusters in the Colombian Amazon and Chocó (Moran's I, Getis-Ord Gi* via gis-mcp), and how past hot spots improve a VT0007-style (VM0048) risk map | Available |
-| **ndvi-sentinel2-redd** | Sentinel-2 NDVI and land cover (ESA WorldCover) for a public REDD+ project | Planned |
+| [**ndvi-sentinel2-redd**](https://github.com/albertolozada/ndvi-sentinel2-redd) | Dry-season Sentinel-2 NDVI 2019-2025 in Tinigua National Natural Park (Colombian Amazon), crossed with ESA WorldCover and checked against Hansen GFC; public COGs read with terrio and cross-checked with GDAL | Available |
 | **qgis-audit-atlas** | Automated QGIS atlas: one evidence map per stratum or plot | Planned |
 
 Every project starts from the [geo-project-template](https://github.com/albertolozada/geo-project-template), so all of them share the same structure and a "run it yourself" notebook.
