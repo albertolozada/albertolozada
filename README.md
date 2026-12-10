@@ -16,6 +16,7 @@
 | [**deforestation-hotspots-colombia**](https://github.com/albertolozada/deforestation-hotspots-colombia) | Where deforestation clusters in the Colombian Amazon and Chocó (Moran's I, Getis-Ord Gi* via gis-mcp), and how past hot spots improve a VT0007-style (VM0048) risk map | Available |
 | [**ndvi-sentinel2-redd**](https://github.com/albertolozada/ndvi-sentinel2-redd) | Dry-season Sentinel-2 NDVI 2019-2025 in Tinigua National Natural Park (Colombian Amazon), crossed with ESA WorldCover and checked against Hansen GFC; public COGs read with terrio and cross-checked with GDAL | Available |
 | [**geoqa-precheck**](https://github.com/albertolozada/geoqa-precheck) | Reproducible pre-checks of the GIS layers, Excel workbooks and PDF reports of carbon projects: CRS, geometry, declared vs. calculated areas, formulas, parameters, monitoring periods and reported reductions, with JSON, Markdown and CSV reports | Available |
+| [**organic-soils-colombia**](https://github.com/albertolozada/organic-soils-colombia) | Independent IPCC Tier 1 recalculation of drainage and fire emissions from organic soils in Colombia, and an open-data pilot in Meta (WorldCover, oil palm map, OSM, MODIS burned area) tested against the published global model | In progress |
 | **qgis-audit-atlas** | Automated QGIS atlas: one evidence map per stratum or plot | Planned |
 
 Every project starts from the [geo-project-template](https://github.com/albertolozada/geo-project-template), so all of them share the same structure and a "run it yourself" notebook.
